@@ -5,9 +5,9 @@
 
 #define TOP_PIN 5
 #define BOTTOM_PIN 7
-#define TOP_LEDS 150
+#define TOP_LEDS 250
 #define BOTTOM_LEDS 104
-#define E_PIN 4
+#define E_PIN 3 //3
 #define E_LEDS 26
 #define BRIGHTNESS 10
 

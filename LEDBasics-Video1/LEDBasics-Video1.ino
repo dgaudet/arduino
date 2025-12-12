@@ -2,8 +2,8 @@
 
 // from https://www.youtube.com/watch?v=4Ut4UK7612M&feature=youtu.be
 // Initialize changeable global variables.
-#define NUM_LEDS 30
-#define LED_PIN 8
+#define NUM_LEDS 96
+#define LED_PIN 4
  
 struct CRGB leds[NUM_LEDS];                                   // Initialize our LED array.
  

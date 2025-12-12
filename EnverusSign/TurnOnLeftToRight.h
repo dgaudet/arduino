@@ -10,9 +10,9 @@ class TurnOnLeftToRight {
       Adafruit_NeoPixel &strip3,
       uint32_t color
     ) {
-//      turnOnLeftToRightTop(strip1, topLedCounter, color);
+      turnOnLeftToRightTop(strip1, topLedCounter, color);
 //      turnOnLeftToRightBottom(strip2, bottomLedCounter, color);
-      turnOnLeftToRightE(strip3, eLedCounter, color);
+//      turnOnLeftToRightE(strip3, eLedCounter, color);
     }
 
    private:
@@ -29,8 +29,8 @@ class TurnOnLeftToRight {
       EVERY_N_MILLISECONDS(lightChangeDelay) {
         int top[topOuter][topInner] = {
           //E
-          {4,2,3,4,17},
-          {3,5,16,18},
+          {4,148,150,151,152},
+          {3,151,16,18},
           {3,6,15,19},
           {3,7,14,20},
           {5,8,9,12,13,21},
