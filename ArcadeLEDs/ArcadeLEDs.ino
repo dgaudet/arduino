@@ -14,7 +14,7 @@ int fadeState = 0;
 int maxState = 100; // used to restart the state and increment the animation number when it hit this number for a given animation
 int changeTime = 1; // used to determine how much time before the state is incremented
 int blendSpeed = 2;
-int brightness = 50; // this is the highest level of brightness that the lights will go to
+int brightness = 250; // this is the highest level of brightness that the lights will go to
 
 uint8_t hue = 0;
 uint8_t blendAmount = 0;
